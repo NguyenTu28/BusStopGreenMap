@@ -5,13 +5,18 @@
     <meta charset="UTF-8" />
     <title>Green Bus Stop Map</title>
     <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
-    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <!-- <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" /> -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <!-- <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script> -->
   </head>
 </head>
 <body>
     <h1>🚌 Bản đồ Nhà chờ Xe buýt Thông minh</h1>
     <p>Giúp bạn tìm các nhà chờ có năng lượng mặt trời và gió 🌞💨</p>
+    <div class="instruction">
+        💡 <strong>Hướng dẫn:</strong> Giữ chuột (hoặc chạm giữ trên di động) vào bất kỳ vị trí nào trên bản đồ trong 2 giây để thêm nhà chờ mới!
+    </div>
     <div id="map"></div>
     <script src="main_page.js"></script>
 </body>

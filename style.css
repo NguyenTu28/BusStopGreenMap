@@ -3,12 +3,78 @@ body {
   text-align: center;
   background-color: #e8f5e9;
   margin: 0;
+  padding: 10px;
+}
+
+h1 {
+  color: #2e7d32;
+  margin: 15px 0;
+}
+
+p {
+  color: #558b2f;
+  margin: 10px 0;
 }
 
 #map {
-  height: 500px;
-  width: 90%;
+  height: 600px;
+  width: 95%;
+  max-width: 1200px;
   margin: 20px auto;
   border-radius: 10px;
   border: 2px solid #4CAF50;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.popup-form {
+  min-width: 250px;
+}
+
+.popup-form input,
+.popup-form textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.popup-form textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.popup-form button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 5px;
+  font-weight: bold;
+}
+
+.popup-form button:hover {
+  background-color: #45a049;
+}
+
+.popup-form button.cancel {
+  background-color: #f44336;
+}
+
+.popup-form button.cancel:hover {
+  background-color: #da190b;
+}
+
+.instruction {
+  background-color: #fff3cd;
+  border: 1px solid #ffc107;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 10px auto;
+  max-width: 600px;
+  color: #856404;
 }
